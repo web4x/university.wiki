@@ -1,0 +1,9 @@
+When we talk about a paradigm shift to web4.0 the concept is pregnant with meaning, 100% conditioned by what we bring to the "new paradigm". In short, it is only a paradigm shift when a paradigm has to be replaced, adapted or only being updated, irrespective of how little. However, and that is the thing, for some it might not be a paradigm shift at all because there is no conflicting paradigm yet, or their worldview is already the paradigm or even past the paradigm. As you can think, each group is a different teaching paradigm for that matter, and the one teaching paradigm can be counter productive to some of the other paradigms, or even outright destructive and absolutely counterproductive.
+
+The 2 extremes or boundaries are:
+1. Replacing the old paradigm with the new paradigm though contrast. It is like the book of Hebrews in the Bible that contrasts the old covenant (OT) with the new one (NT) that Jesus inaugurated,
+2. On the other boundary the new paradigm can just fill the void and is the only paradigm that ever occupies the receptive worldview, or reaffirms the respective worldview.
+
+For the one the learning experience will be like "This is how we use to do it, but this is the absolute superior way to do it today", the other group will say "Can you believe it people use to do it like this, how stupid, and I've got no idea how it could've worked".
+
+So the big question is how we construct a curriculum that reaches both extremes, or how we keep the respective curriculums apart if we indeed construct one for all the blends, not to mention how difficult it is to determine all the blends. 
